@@ -1,7 +1,11 @@
-### EXPERIMENT-06-DEVELOPMENT-OF-LADDER-LOGIC-FOR-TIMER-ONDELAY-FUCTION-ON-PLC-HARDWARE-
-## NAME: Shaik Azeez Ahamad
-## REG NO: 212223110046
-## DATE: 30.11.2026
+# EXPERIMENT-06-DEVELOPMENT-OF-LADDER-LOGIC-FOR-TIMER-ONDELAY-FUCTION-ON-PLC-HARDWARE-
+
+#### NAME : SHAIK AZEEZ AHAMAD
+#### REG.NO : 212223110046
+#### DEPARTMENT: B.E CSE(IOT)
+#### DATE : 30/11/2026
+
+
 ### AIM 
 To develop and execute a ladder logic program using an ON-Delay Timer (TON) in Delta SV2 PLC, and observe its behavior on PLC hardware.
 ### Hardware & Software Required:
@@ -54,13 +58,15 @@ S.No	Input (X0)	Time Delay (sec)	Output (Y0)
 
 
 ###  HARDWARE SETUP 
-![alt text](exp6Hardware.jpeg)
 
-### LADDER LOGIC
-![alt text](<Screenshot 2026-08-27 160450.png>)
-### MONITOR TABLE
-![alt text](<Screenshot 2026-08-27 160409.png>)
-### OUTPUT
-![alt text](exp6Out.jpeg)
+
+<img width="830" height="605" alt="Screenshot 2026-08-20 155006" src="https://github.com/user-attachments/assets/e406e372-d236-41f9-9343-64afb42998b5" />
+
+
+### LADDER LOGIC :
+<img width="1917" height="1077" alt="Screenshot 2026-08-20 155429" src="https://github.com/user-attachments/assets/93029e46-d6d3-4dcf-a280-bdfef735c6f0" />
+
+<img width="1918" height="1077" alt="image" src="https://github.com/user-attachments/assets/14762e04-b1ca-4397-b172-06f35bbf7af2" />
+
 ### Conclusion:
 The ON-Delay timer function was successfully implemented using Delta SV2 PLC. The output activated after a 0.5-second delay once the input was turned ON.
